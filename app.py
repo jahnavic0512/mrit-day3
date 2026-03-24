@@ -1,5 +1,4 @@
-HEAD
-# some code
+print("Welcome to DevOps Project 🚀")
 
-# some other code
-feature-notifications
+def greet_user(name):
+    return f"Hello, {name}!"
