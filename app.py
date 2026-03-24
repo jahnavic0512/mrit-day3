@@ -1,3 +1,3 @@
-def send_notification(message):
-    return f"Notification: {message}"
+def greet_user(name):
+    return f"Welcome back, {name}! Ready to manage tasks?"
 
