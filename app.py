@@ -1,6 +1,3 @@
-tasks = []
-
-def add_task(task):
-    tasks.append(task)
-    return "Task added"
+def greet_user(name):
+    return f"Hi {name}, ready to manage tasks?"
 
