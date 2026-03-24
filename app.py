@@ -1,5 +1,2 @@
-tasks = []
-
-def add_task(task):
-    tasks.append(task)
-    return "Task added"
+def send_notification(message):
+    return f"Notification: {message}"
