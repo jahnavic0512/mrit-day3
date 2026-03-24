@@ -1,2 +1,5 @@
-def greet_user(name):
-    return f"Welcome back, {name}! Ready to manage tasks?"
+<<<<<<< HEAD
+# some code
+=======
+# some other code
+>>>>>>> feature-notifications
